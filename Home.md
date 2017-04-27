@@ -1,1 +1,1 @@
-나무라이브 ([https://namu.live/](https://namu.live/))를 대체하기 위한 사이트를 만드는 프로젝트입니다.
+Nothing Here Yet
